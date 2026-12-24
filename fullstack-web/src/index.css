@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #fff9ec;
+  --bg: #ffffff;
   --surface: #ffffff;
   --ink: #202124;
   --muted: #5f6368;
@@ -9,10 +9,6 @@
   --red: #ea4335;
   --yellow: #fbbc04;
   --green: #34a853;
-
-  --bubble-blue: #d2e3fc;
-  --bubble-red: #fad2cf;
-  --bubble-green: #ceead6;
 
   --border-width: 3px;
   --shadow-default: 5px 5px 0;
@@ -37,9 +33,6 @@
   --color-brand-red: var(--red);
   --color-brand-yellow: var(--yellow);
   --color-brand-green: var(--green);
-  --color-bubble-blue: var(--bubble-blue);
-  --color-bubble-red: var(--bubble-red);
-  --color-bubble-green: var(--bubble-green);
 
   --font-sans: "Google Sans Flex", sans-serif;
 }
@@ -58,6 +51,8 @@
     margin: 0;
     min-height: 100svh;
     background-color: var(--bg);
+    background-image: radial-gradient(#c4c7cc 1px, transparent 1.5px);
+    background-size: 24px 24px;
     color: var(--ink);
     overflow-x: clip;
   }
